@@ -1,0 +1,28 @@
+CODE SECURE ESCROW - BUILD VERIFICATION REPORT (Ruby on Rails) v1.0
+======================================================================
+Deposit          : <work>/deposit2
+Deposit content  : e38f4d3dd8d93b7a897924133f24e1d9dba78f7c4cd5a8c965b4155deab6c5a6  (SHA-256 of file list)
+Started (UTC)    : 2026-12-09T05:32:07Z
+
+Environment
+  [OK]   no network access: build uses the deposit only
+  Ruby required/used    : 3.3.6 / 3.3.6
+  Bundler required      : 2.5.22
+  Gems in vendor/cache  : 85
+
+Steps
+  [PASS] Ruby version matches .ruby-version (0s)
+  [PASS] Bundler 2.5.22 installed from deposit/tooling (1s)
+  [PASS] All gems install offline from vendor/cache (frozen lockfile) (45s)
+  [PASS] PostgreSQL started (local, no network) (1s)
+  [PASS] Redis started (local) (0s)
+  [PASS] Database created and schema loaded (4s)
+  [PASS] All code files load (zeitwerk:check, production) (2s)
+  [PASS] Assets compile (assets:precompile, production) (1s)
+  [PASS] Sidekiq loads and connects to Redis (2s)
+  [PASS] Application boots and serves /up (production) (2s)
+  [PASS] Vendor's automated test suite passes (5s)
+
+Built artefacts   : public/assets (5 files) - fingerprints kept for the production match
+Finished (UTC)    : 2026-12-09T05:33:10Z
+RESULT            : PASS (11 of 11 steps)

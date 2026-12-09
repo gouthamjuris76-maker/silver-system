@@ -1,0 +1,42 @@
+CODE SECURE ESCROW - BUILD VERIFICATION REPORT (Ruby on Rails) v1.0
+======================================================================
+Deposit          : <work>/deposit3
+Deposit content  : 80262145a2667a10bff414e20f11e6f15c27281efb1c468a3a7209922a8e883f  (SHA-256 of file list)
+Started (UTC)    : 2026-12-09T05:33:17Z
+
+Environment
+  [OK]   no network access: build uses the deposit only
+  Ruby required/used    : 3.3.6 / 3.3.6
+  Bundler required      : 2.5.22
+  Gems in vendor/cache  : 84
+
+Steps
+  [PASS] Ruby version matches .ruby-version (0s)
+  [PASS] Bundler 2.5.22 installed from deposit/tooling (1s)
+  [FAIL] All gems install offline from vendor/cache (frozen lockfile) (1s) - cause:
+           Could not find sidekiq-6.0.4 in cached gems or installed locally
+  [PASS] PostgreSQL started (local, no network) (1s)
+  [PASS] Redis started (local) (0s)
+  [FAIL] Database created and schema loaded (0s) - cause:
+           bundler: failed to load command: bin/rails (bin/rails)
+           /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/definition.rb:599:in `materialize': Could not find rails-7.1.6, sprockets-rails-3.5.2, pg-1.7.1-x86_64-linux, puma-8.2.0, importmap-rails-2.2.3, debug-
+           	from /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+  [FAIL] All code files load (zeitwerk:check, production) (0s) - cause:
+           bundler: failed to load command: bin/rails (bin/rails)
+           /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/definition.rb:599:in `materialize': Could not find rails-7.1.6, sprockets-rails-3.5.2, pg-1.7.1-x86_64-linux, puma-8.2.0, importmap-rails-2.2.3, debug-
+           	from /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+  [FAIL] Assets compile (assets:precompile, production) (1s) - cause:
+           bundler: failed to load command: bin/rails (bin/rails)
+           /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/definition.rb:599:in `materialize': Could not find rails-7.1.6, sprockets-rails-3.5.2, pg-1.7.1-x86_64-linux, puma-8.2.0, importmap-rails-2.2.3, debug-
+           	from /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+  [FAIL] Sidekiq loads and connects to Redis (0s) - cause:
+           /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/definition.rb:599:in `materialize': Could not find rails-7.1.6, sprockets-rails-3.5.2, pg-1.7.1-x86_64-linux, puma-8.2.0, importmap-rails-2.2.3, debug-
+  [FAIL] Application boots and serves /up (production) (40s) - cause:
+  [FAIL] Vendor's automated test suite passes (0s) - cause:
+           bundler: failed to load command: bin/rails (bin/rails)
+           /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/definition.rb:599:in `materialize': Could not find rails-7.1.6, sprockets-rails-3.5.2, pg-1.7.1-x86_64-linux, puma-8.2.0, importmap-rails-2.2.3, debug-
+           	from /opt/rbenv/versions/3.3.6/lib/ruby/3.3.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+
+Built artefacts   : public/assets ( files) - fingerprints kept for the production match
+Finished (UTC)    : 2026-12-09T05:34:02Z
+RESULT            : FAIL (7 of 11 steps failed)
